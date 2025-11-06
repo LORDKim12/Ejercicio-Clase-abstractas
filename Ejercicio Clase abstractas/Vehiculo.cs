@@ -8,8 +8,8 @@ namespace Ejercicio_Clase_abstractas
 {
     internal abstract class Vehiculo
     {
-        public string marca { get; set; }
-        public string modelo { get; set; }
+        public string? marca { get; set; }
+        public string? modelo { get; set; }
         public int anio { get; set; }
         public abstract double calcular_costo_mantenimiento();
 
